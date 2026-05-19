@@ -255,6 +255,21 @@ const inquisitors = [
       ]
     }),
     new Inquisitor({
+      name: "Tualon Yaluna",
+      note: "(12th Brother?)",
+      img: "Tualon.png",
+      img_w: 180,
+      img_pos: { bottom: 0, left: -50, "z-index": 10000 },
+      lightsaber_img: "ut_l.png",
+      species: "Twi'lek",
+      gender: "Male",
+      died: "Coruscant, before 14 BBY",
+      appearances: [
+        new Episode({ type: "novel", title: "Inquisitor: Rise of the Red Blade" }),
+        new Episode({ type: "comic", title: "Star Wars: Darth Vader (2017) Vol.4 Fortress Vader" }),
+      ]
+    }),
+    new Inquisitor({
       name: "13th Sister",
       note: "(Iskat Akaris)",
       img: "uf.png",
@@ -263,21 +278,6 @@ const inquisitors = [
       lightsaber_img: "uf_l.png",
       species: "Pkorian",
       gender: "Female",
-      died: "Coruscant, before 14 BBY",
-      appearances: [
-        new Episode({ type: "novel", title: "Inquisitor: Rise of the Red Blade" }),
-        new Episode({ type: "comic", title: "Star Wars: Darth Vader (2017) Vol.4 Fortress Vader" }),
-      ]
-    }),
-    new Inquisitor({
-      name: "Tualon Yaluna",
-      note: "(14th Brother?)",
-      img: "Tualon.png",
-      img_w: 180,
-      img_pos: { bottom: 0, left: -50, "z-index": 10000 },
-      lightsaber_img: "ut_l.png",
-      species: "Twi'lek",
-      gender: "Male",
       died: "Coruscant, before 14 BBY",
       appearances: [
         new Episode({ type: "novel", title: "Inquisitor: Rise of the Red Blade" }),
