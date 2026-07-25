@@ -116,8 +116,11 @@
   .swatch-btn{
     background:#111; border:1px solid var(--line); border-radius:9px; padding:.6em .3em;
     text-align:center; cursor:pointer; color:var(--dim); font-size:.7em; font-weight:600;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:.35em; min-height:5.4em; line-height:1.25; transition:.15s;
   }
-  .swatch-btn svg{ width:26px; height:26px; margin-bottom:.35em; }
+  .swatch-btn svg{ width:26px; height:26px; flex:none; }
+  .swatch-btn:hover{ border-color:var(--accent-2); color:var(--text); }
   .swatch-btn.active{ border-color:var(--accent); background:rgba(0,123,255,.14); color:#fff; }
 
   .color-row{ display:flex; align-items:center; gap:.7em; margin-bottom:.8em; }
@@ -161,6 +164,7 @@
   input[type=range]{ width:100%; accent-color:var(--accent); }
 
   .frame-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:.55em; margin-bottom:1em; }
+  .frame-grid .swatch-btn{ min-height:3.2em; font-size:.78em; }
 
   /* preview panel */
   .preview-panel{ position:sticky; top:1.2em; text-align:center; }
