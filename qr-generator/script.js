@@ -216,12 +216,9 @@
     };
     if (logoDataUrl) options.image = logoDataUrl;
 
-    if (!qr){
-      qr = new QRCodeStyling(options);
-      qr.append($('qr-target'));
-    } else {
-      qr.update(options);
-    }
+    $('qr-target').innerHTML = '';
+    qr = new QRCodeStyling(options);
+    qr.append($('qr-target'));
   }
 
   /* ---------- downloads ---------- */
