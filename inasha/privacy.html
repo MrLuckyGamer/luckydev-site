@@ -30,7 +30,7 @@
         <div class="page-header">
             <a href="index.html" class="back-link">← Back to Home</a>
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last Updated: February 23, 2026</p>
+            <p class="last-updated">Last Updated: September 3, 2026</p>
         </div>
 
         <div class="content">
@@ -92,13 +92,16 @@
                 <li><strong>Interaction Timestamps:</strong> When commands were executed (for rate limiting and abuse prevention)</li>
             </ul>
 
-            <h3>2.3 Game and Fun Feature Data</h3>
-            <p>For certain features, we temporarily store:</p>
+            <h3>2.3 Game, Casino, and Moderation Data</h3>
+            <p>Some features persist data in JSON files on our server for as long as the Bot remains in your server, so that progress and history aren't lost between restarts:</p>
             <ul>
-                <li><strong>Fish Leaderboard Data:</strong> User IDs and fish counts for the fishing game</li>
-                <li><strong>Game Results:</strong> Outcomes of commands like ship, family, gay, freaky (processed temporarily)</li>
+                <li><strong>Casino Balances:</strong> User IDs and coin balances for the virtual, no-real-value in-bot currency (<code>balance</code>, <code>daily</code>, <code>roulette</code>, <code>slots</code>)</li>
+                <li><strong>Fish Leaderboard Data:</strong> User IDs, fish counts, and fishing cooldowns for the <code>fish</code>/<code>fishlb</code> commands</li>
+                <li><strong>Family Tree Data:</strong> User IDs and the parent/child/sibling relationships created with the <code>family</code> command</li>
+                <li><strong>Warnings:</strong> User IDs, warning reasons, and who issued them, for the <code>warn</code> moderation command</li>
             </ul>
-            <p><strong>Note:</strong> This data is stored locally in memory or in simple JSON files and is never shared with third parties.</p>
+            <p>Other commands, like <code>ship</code>, <code>gay</code>, and <code>freaky</code>, generate a result on the spot and don't store anything.</p>
+            <p><strong>Note:</strong> This data is stored locally in simple JSON files on our server and is never shared with third parties.</p>
 
             <h3>2.4 Server Statistics Configuration</h3>
             <p>If you enable server statistics tracking:</p>
@@ -154,9 +157,9 @@
 
             <h3>5.3 Data Retention</h3>
             <ul>
-                <li><strong>Active Servers:</strong> Configuration data is retained while Inasha is in your server</li>
+                <li><strong>Active Servers:</strong> Configuration, casino, fishing, family tree, and warning data is retained while Inasha is in your server</li>
                 <li><strong>Removed Servers:</strong> When Inasha is removed from a server, associated data is deleted within 30 days</li>
-                <li><strong>Command Data:</strong> Processed in real-time and not permanently stored</li>
+                <li><strong>One-off Command Results:</strong> Commands like ship, gay, and freaky are processed in real-time and not stored</li>
                 <li><strong>Logs:</strong> Basic error and system logs may be kept for up to 30 days for debugging purposes</li>
             </ul>
 
